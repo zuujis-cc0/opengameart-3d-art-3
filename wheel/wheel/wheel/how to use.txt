@@ -1,0 +1,9 @@
+how to use:
+
+blender file-
+open the blender file and you´re good to go
+
+import-
+open your project and click import and select alembic(.abc)
+and you´re good to go
+ 

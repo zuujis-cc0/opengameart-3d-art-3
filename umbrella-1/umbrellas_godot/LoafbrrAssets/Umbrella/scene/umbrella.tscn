@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bfy5emu52t45h"]
+
+[ext_resource type="PackedScene" uid="uid://bpurwpt4cm182" path="res://Assets/LoafbrrAssets/Umbrella/scene/umbrellas/umbrella_big.tscn" id="7_dx270"]
+[ext_resource type="PackedScene" uid="uid://bg1kjhgohafd5" path="res://Assets/LoafbrrAssets/Umbrella/scene/umbrellas/umbrella_small.tscn" id="8_h8yqx"]
+
+[node name="Node3D" type="Node3D" unique_id=66765955]
+
+[node name="Umbrella_Big2" parent="." unique_id=1858882103 instance=ExtResource("7_dx270")]
+
+[node name="Umbrella_Small2" parent="." unique_id=972242380 instance=ExtResource("8_h8yqx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2411073, 0, 0)

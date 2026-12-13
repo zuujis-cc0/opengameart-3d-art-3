@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://5ge4cyol24fo"]
+
+[ext_resource type="Shader" uid="uid://bfb5r7jaln1cu" path="res://Assets/LoafbrrAssets/Umbrella/Material/ORM_RGB_VertexPaint_Shader_v5_Cull_Back.gdshader" id="1_67tj7"]
+[ext_resource type="Texture2D" uid="uid://dwwx4mbq788sv" path="res://Assets/LoafbrrAssets/Umbrella/Textures/Umbrella_Big/Umbrella_Big_Diffuse_2K_A.png" id="2_xkr5u"]
+[ext_resource type="Texture2D" uid="uid://cbm7fqwebxlmv" path="res://Assets/LoafbrrAssets/Umbrella/Textures/Umbrella_Big/Umbrella_Big_Normal_2K.png" id="3_yqisf"]
+[ext_resource type="Texture2D" uid="uid://d1ptc3sdeulns" path="res://Assets/LoafbrrAssets/Umbrella/Textures/Umbrella_Big/Umbrella_Big_ORM_2K.png" id="4_hecpb"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_67tj7")
+shader_parameter/albedoA = Color(1, 1, 1, 1)
+shader_parameter/texture_albedoA = ExtResource("2_xkr5u")
+shader_parameter/texture_ormA = ExtResource("4_hecpb")
+shader_parameter/roughnessA = 1.0
+shader_parameter/specularA = 0.5
+shader_parameter/metallicA = 1.0
+shader_parameter/texture_normalA = ExtResource("3_yqisf")
+shader_parameter/normal_scaleA = 1.0
+shader_parameter/alpha_scissor_thresholdA = 0.9
+shader_parameter/emissionA = Color(0, 0, 0, 1)
+shader_parameter/emission_energyA = 0.0
+shader_parameter/uv1_scale = Vector3(1, 1, 1)
+shader_parameter/uv1_offset = Vector3(0, 0, 0)

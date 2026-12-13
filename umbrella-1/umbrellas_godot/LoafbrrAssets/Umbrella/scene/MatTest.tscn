@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bpw25of0wleed"]
+
+[ext_resource type="Material" uid="uid://5ge4cyol24fo" path="res://Assets/LoafbrrAssets/Umbrella/Material/Umbrella_Big_Mat.tres" id="1_npqbk"]
+[ext_resource type="Material" uid="uid://boynveg5ji2i6" path="res://Assets/LoafbrrAssets/Umbrella/Material/Umbrella_Small_Mat.tres" id="2_ikd2f"]
+[ext_resource type="Material" uid="uid://cawpeb3p22y13" path="res://Assets/LoafbrrAssets/Umbrella/Material/Umbrella_Big_Cloth_Out.tres" id="3_8kvio"]
+[ext_resource type="Material" uid="uid://b1fuuf5e87hfe" path="res://Assets/LoafbrrAssets/Umbrella/Material/Umbrella_Big_Cloth_In.tres" id="4_guj4e"]
+[ext_resource type="Material" uid="uid://b712p0spncyg6" path="res://Assets/LoafbrrAssets/Umbrella/Material/Umbrella_Small_Cloth_Out.tres" id="5_cw3il"]
+[ext_resource type="Material" uid="uid://co2hbfkpqe6v6" path="res://Assets/LoafbrrAssets/Umbrella/Material/Umbrella_Small_Cloth_In.tres" id="6_sdsq6"]
+[ext_resource type="PackedScene" uid="uid://dvb2cylccbjsp" path="res://Assets/LoafbrrAssets/Umbrella/glb/Umbrella_Big.glb" id="7_jfr8c"]
+[ext_resource type="PackedScene" uid="uid://demsf2t8de7k2" path="res://Assets/LoafbrrAssets/Umbrella/glb/Umbrella_Small.glb" id="8_xr57x"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_22lbh"]
+
+[node name="Node3D" type="Node3D" unique_id=66765955]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1767063669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9089413, -0.015227675, 0.026870012)
+material_override = ExtResource("1_npqbk")
+mesh = SubResource("BoxMesh_22lbh")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=580741079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4160457, 0, 0)
+material_override = ExtResource("2_ikd2f")
+mesh = SubResource("BoxMesh_22lbh")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1118950877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9089413, -0.015227675, 1.585877)
+material_override = ExtResource("3_8kvio")
+mesh = SubResource("BoxMesh_22lbh")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=865800908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9089413, -0.015227675, 2.7948465)
+material_override = ExtResource("4_guj4e")
+mesh = SubResource("BoxMesh_22lbh")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=1232824684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4089413, -0.015227675, 1.585877)
+material_override = ExtResource("5_cw3il")
+mesh = SubResource("BoxMesh_22lbh")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="." unique_id=268734859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4089413, -0.015227675, 2.7948465)
+material_override = ExtResource("6_sdsq6")
+mesh = SubResource("BoxMesh_22lbh")
+
+[node name="Umbrella_Big" parent="." unique_id=1505204725 instance=ExtResource("7_jfr8c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.513832)
+
+[node name="Umbrella_Small2" parent="." unique_id=1056836528 instance=ExtResource("8_xr57x")]
